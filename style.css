@@ -1,0 +1,78 @@
+body{background:#eef;font-family:Arial}
+.app{max-width:480px;margin:auto}
+.card{background:#fff;padding:15px;border-radius:10px;margin:10px 0}
+input,select,button{width:100%;margin:5px 0;padding:8px}
+button{background:#007bff;color:#fff;border:none;border-radius:6px}
+table{width:100%}
+ul{list-style:none;padding:0}
+li{display:flex;justify-content:space-between}
+
+body {
+    background: #eef2f5;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 450px;
+    background: #fff;
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+h2, h3 {
+    text-align: center;
+}
+
+label {
+    margin-top: 10px;
+    display: block;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 6px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.excluir {
+    color: red;
+    text-decoration: none;
+}
+
+.total {
+    margin-top: 15px;
+    font-size: 18px;
+    text-align: center;
+    font-weight: bold;
+}
